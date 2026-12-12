@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" role="img" aria-label="TulioMir Software">
+  <path d="M20 8 L5 30 L20 52 M100 8 L115 30 L100 52" fill="none" stroke="#3DDC84" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="60,6 46,30 60,30" fill="#C9F7DC"/>
+  <polygon points="60,6 74,30 60,30" fill="#8FE8B5"/>
+  <polygon points="33,30 87,30 76,48 44,48" fill="#1F9D57"/>
+</svg>
